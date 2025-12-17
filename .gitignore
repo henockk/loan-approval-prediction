@@ -1,0 +1,36 @@
+# create common files
+echo "# Student performance ML project" > README.md
+pip freeze > requirements.txt         # from your activated venv to capture deps
+
+# stage & commit
+git add .
+git commit -m "Initial commit — project files, README, requirements"
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+env/
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints
+*.ipynb_checkpoints
+
+# Byte-compiled
+*.egg-info/
+
+# VS Code
+.vscode/
+
+# Data / large files (do NOT commit raw data)
+
+*.csv
+*.h5
+*.pkl
+
+# OS
+.DS_Store
+Thumbs.db
